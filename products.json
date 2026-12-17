@@ -1,0 +1,24 @@
+
+[
+  {
+    "product_id": 101,
+    "product_name": "Laptop",
+    "category": "Electronics",
+    "price": 55000,
+    "updated_at": "2026-12-05"
+  },
+  {
+    "product_id": 102,
+    "product_name": "Mobile",
+    "category": "Electronics",
+    "price": 25000,
+    "updated_at": "2026-12-06"
+  },
+  {
+    "product_id": 103,
+    "product_name": "Chair",
+    "category": "Furniture",
+    "price": 4500,
+    "updated_at": "2026-12-07"
+  }
+]
